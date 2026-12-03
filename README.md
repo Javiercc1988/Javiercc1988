@@ -14,8 +14,8 @@ Construyo productos web con foco en interfaz, rendimiento y experiencia de desar
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,nextjs,astro,tailwind,nodejs,docker,githubactions,storybook&theme=dark&perline=11">
-  <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,nextjs,astro,tailwind,nodejs,docker,githubactions,storybook&theme=light&perline=11" alt="TypeScript, Vue, Nuxt, React, Next.js, Astro, Tailwind CSS, Node.js, Docker, GitHub Actions y Storybook">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cvue%2Cnuxtjs%2Creact%2Cnextjs%2Castro%2Ctailwind%2Cnodejs%2Cdocker%2Cgithubactions%2Cstorybook&amp;theme=dark&amp;perline=11">
+  <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,nextjs,astro,tailwind,nodejs,docker,githubactions,storybook&amp;theme=light&amp;perline=11" alt="TypeScript, Vue, Nuxt, React, Next.js, Astro, Tailwind CSS, Node.js, Docker, GitHub Actions y Storybook">
 </picture>
 
 `TanStack Query` · `Zustand` · `Drizzle ORM` · `AI SDK` · `Radix UI` · `Turborepo`
