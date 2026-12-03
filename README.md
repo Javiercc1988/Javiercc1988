@@ -37,4 +37,4 @@ Parte del trabajo es privado; describo el alcance sin exponer código ni cliente
 
 ## Contacto
 
-[GitHub](https://github.com/Javiercc1988)
+[LinkedIn](https://www.linkedin.com/in/javier-cc-wdev/) · [GitHub](https://github.com/Javiercc1988)
