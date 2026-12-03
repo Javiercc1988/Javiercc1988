@@ -17,11 +17,9 @@ Construyo productos web y flujos de IA aplicada: RAG, agentes y automatización.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cvue%2Cnuxtjs%2Creact%2Cnextjs%2Cangular%2Castro%2Ctailwind%2Cnodejs%2Cdocker%2Cgithubactions%2Cstorybook&amp;theme=dark&amp;perline=12">
-    <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,nextjs,angular,astro,tailwind,nodejs,docker,githubactions,storybook&amp;theme=light&amp;perline=12" alt="TypeScript, Vue, Nuxt, React, Next.js, Angular, Astro, Tailwind CSS, Node.js, Docker, GitHub Actions y Storybook">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cangular%2Castro%2Ctailwind%2Cnodejs%2Cvue%2Cnuxtjs&amp;theme=dark&amp;perline=9">
+    <img src="https://skillicons.dev/icons?i=ts,nextjs,react,angular,astro,tailwind,nodejs,vue,nuxtjs&amp;theme=light&amp;perline=9" alt="TypeScript, Next.js, React, Angular, Astro, Tailwind CSS, Node.js, Vue y Nuxt">
   </picture>
-  &nbsp;
-  <img src="./assets/logos/shadcn.svg" width="48" height="48" alt="shadcn/ui" title="shadcn/ui">
 </p>
 
 **AI Engineering**
