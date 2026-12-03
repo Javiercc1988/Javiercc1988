@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" alt="Javier Callejón — AI Engineering & Frontend" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-ai.svg">
+  <img src="./assets/banner-light-ai.svg" alt="Javier Callejón — AI Engineering & Frontend" width="100%">
 </picture>
 
 ### AI Engineering & Frontend · Vue/Nuxt · React/Next · TypeScript
