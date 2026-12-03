@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="banner-dark-title banner-dark-desc">
-  <title id="banner-dark-title">Javier Callejón — Frontend Developer</title>
+  <title id="banner-dark-title">Javier Callejón — AI Engineering &amp; Frontend</title>
   <desc id="banner-dark-desc">Banner con el nombre, rol, stack y ubicación de Javier Callejón</desc>
   <defs>
     <linearGradient id="banner-dark-accent" x1="0" y1="0" x2="1" y2="1">
@@ -50,8 +50,8 @@
 
   <!-- Texto -->
   <text x="216" y="128" font-family="Inter, system-ui, sans-serif" font-size="48" font-weight="700" fill="#F8FAFC">Javier Callejón</text>
-  <text x="218" y="164" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">Frontend Developer</text>
-  <text x="218" y="197" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="500" fill="#A78BFA">Vue · Nuxt · React · Next.js · TypeScript</text>
+  <text x="218" y="164" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">AI Engineering &amp; Frontend</text>
+  <text x="218" y="197" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="500" fill="#A78BFA">Vue · Nuxt · React · Next.js · Angular · TypeScript</text>
   <text x="218" y="226" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#94A3B8">Valencia, España</text>
   <rect x="218" y="242" width="64" height="3" rx="1.5" fill="url(#banner-dark-accent)"/>
 </svg>
