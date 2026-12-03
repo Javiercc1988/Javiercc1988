@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="banner-dark-title banner-dark-desc">
+  <title id="banner-dark-title">Javier Callejón — Frontend Developer</title>
+  <desc id="banner-dark-desc">Banner con el nombre, rol, stack y ubicación de Javier Callejón</desc>
+  <defs>
+    <linearGradient id="banner-dark-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="banner-dark-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B1020" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0B1020" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="banner-dark-glow" cx="0.85" cy="0.15" r="0.65">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="banner-dark-glow-cyan" cx="0.55" cy="1" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="banner-dark-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="#0B1020"/>
+  <rect width="1200" height="300" fill="url(#banner-dark-grid)" opacity="0.7"/>
+  <rect width="1200" height="300" fill="url(#banner-dark-glow)"/>
+  <rect width="1200" height="300" fill="url(#banner-dark-glow-cyan)"/>
+  <rect x="620" width="580" height="300" fill="url(#banner-dark-fade)" opacity="0.45"/>
+
+  <!-- Ventana de navegador decorativa -->
+  <g>
+    <rect x="826" y="70" width="306" height="166" rx="18" fill="#0F172A" stroke="#24304A"/>
+    <rect x="826" y="70" width="306" height="36" rx="18" fill="#111C33"/>
+    <rect x="826" y="86" width="306" height="20" fill="#111C33"/>
+    <circle cx="848" cy="88" r="4.5" fill="#F87171"/>
+    <circle cx="866" cy="88" r="4.5" fill="#FBBF24"/>
+    <circle cx="884" cy="88" r="4.5" fill="#34D399"/>
+    <rect x="852" y="128" width="118" height="10" rx="5" fill="#312E81"/>
+    <rect x="852" y="150" width="224" height="8" rx="4" fill="#1E293B"/>
+    <rect x="852" y="168" width="184" height="8" rx="4" fill="#1E293B"/>
+    <rect x="852" y="186" width="204" height="8" rx="4" fill="#1E293B"/>
+    <rect x="852" y="206" width="76" height="14" rx="7" fill="url(#banner-dark-accent)" opacity="0.95"/>
+  </g>
+
+  <!-- Monograma -->
+  <rect x="72" y="94" width="112" height="112" rx="26" fill="url(#banner-dark-accent)"/>
+  <text x="128" y="168" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">JC</text>
+
+  <!-- Texto -->
+  <text x="216" y="128" font-family="Inter, system-ui, sans-serif" font-size="48" font-weight="700" fill="#F8FAFC">Javier Callejón</text>
+  <text x="218" y="164" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="500" fill="#CBD5E1">Frontend Developer</text>
+  <text x="218" y="197" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="500" fill="#A78BFA">Vue · Nuxt · React · Next.js · TypeScript</text>
+  <text x="218" y="226" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#94A3B8">Valencia, España</text>
+  <rect x="218" y="242" width="64" height="3" rx="1.5" fill="url(#banner-dark-accent)"/>
+</svg>
